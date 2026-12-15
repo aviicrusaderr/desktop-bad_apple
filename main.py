@@ -10,7 +10,7 @@ import win32process
 import math
 
 # --- CONFIGURATION ---
-VIDEO_PATH = r"C:\Users\User\Downloads\badapple.mp4"
+VIDEO_PATH = r"..." # Add video path here
 # ---------------------
 
 LVM_FIRST = 0x1000
@@ -83,7 +83,7 @@ def main():
   print(f"Found {icon_count} icons on Desktop.")
 
   if icon_count < 200:
-    print("Please add ",200 - icon_count , " more icons in your desktop")
+    print("Please add ",200 - icon_count , " more icons in your desktop by running dummyfile_cloner.py")
     return
 
   original_positions = get_icon_positions(hwnd, icon_count)
