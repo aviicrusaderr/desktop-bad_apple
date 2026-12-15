@@ -5,7 +5,7 @@ A simple program that turns your desktop icons into a Bad Apple video, you can c
 
 # How to use:
 1. Edit the main.py file, add your target video path here.
-2. Make sure your Desktop contains 200 or more files, (you can also use make Dummy Files)
+2. Make sure your Desktop contains 200 or more files, (you can also use Dummy Files)
 3. Run run.bat and minimize your windows and enjoy!
 4. Press Esc to cancel and all of your icons will be placed back to its original position
 
