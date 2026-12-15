@@ -1,5 +1,7 @@
 # desktop-bad_apple
 A simple program that turns your desktop icons into a Bad Apple video, you can click Esc to stop the program.
+<small><span style="color: gray;">dont worry! your desktop will be placed back to its original position</span></small>
+
 
 # How to use:
 1. Edit the main.py file, add your target video path here.
