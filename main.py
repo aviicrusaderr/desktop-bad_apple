@@ -84,6 +84,7 @@ def main():
 
   if icon_count < 200:
     print("Please add ",200 - icon_count , " more icons in your desktop by running dummyfile_cloner.py")
+    time.sleep(3)
     return
 
   original_positions = get_icon_positions(hwnd, icon_count)
